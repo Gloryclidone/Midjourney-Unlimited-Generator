@@ -1,7 +1,7 @@
 # Midjourney
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Midjourney-Unlimited-Generator)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Midjourney-Unlimited-Generator)
+> #### Archive Раsswоrd: `2026`
 
 AI-powered image and video generation service that creates high-quality visuals from text prompts via web and Discord.
 
